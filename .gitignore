@@ -1,0 +1,29 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+.env
+
+# Large datasets and media
+dataset/
+CCTV Footage/
+*.mp4
+*.xlsx
+*.csv
+
+# Model weights
+*.pt
+
+# Databases and outputs
+*.db
+*.sqlite3
+*.log
+
+# IDE files
+.vscode/
+.idea/
+.gemini/
